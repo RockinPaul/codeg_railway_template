@@ -15,4 +15,5 @@
 ### Upgrading an existing deployment
 
 Nothing to change; the token stays the same. **Back up `/data` first** if you rely on its history:
-on first start `codeg` applies two forward-only database migrations (`srn_web`, `personal_agent`).
+on first start `codeg` applies seven forward-only database migrations (SRN web sign-in,
+conversation selector state, the personal assistant tables and indexes, model provider protocols).
