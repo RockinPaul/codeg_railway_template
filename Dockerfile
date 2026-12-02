@@ -1,8 +1,8 @@
 # codeg — collaborative multi-agent AI coding workspace (https://github.com/xintaofei/codeg)
 #
 # Upstream publishes multi-arch images, so this is a thin pin rather than a build.
-# 0.45.0 index digest: sha256:3afd5a478ef259f7b5bbb491474fcbcf3fbcb615d94ad0a7eb2b26e790a87e32
-ARG CODEG_VERSION=0.45.0
+# 0.50.2 index digest: sha256:b586d9d72e87a9bbe4ae06f560272ec8e973c1203c40a47a2411f8a3b4e118df
+ARG CODEG_VERSION=0.50.2
 FROM xintaofei/codeg:${CODEG_VERSION}
 
 # Baked rather than set as service variables: template generation turns a literal
